@@ -11,7 +11,7 @@ This page lists the release notes of all recent versions of Snapd, summarising n
 
 ## Latest stable release
 
-**{ref}`Snapd 2.78 <release-notes_snapd-2-78>`** (3 November 2026)
+**{ref}`Snapd 2.79 <release-notes_snapd-2-79>`** (January 6, 2027)
 
 ## Next planned release
 
@@ -48,6 +48,7 @@ We greatly appreciate your contributions and support!
 
 ## Older releases
 
+* {ref}`Snapd 2.78 <release-notes_snapd-2-78>`
 * {ref}`Snapd 2.77 <release-notes_snapd-2-77>`
 * {ref}`Snapd 2.76 <release-notes_snapd-2-76>`
 * {ref}`Snapd 2.75 <release-notes_snapd-2-75>`
@@ -95,6 +96,7 @@ We greatly appreciate your contributions and support!
 :hidden:
 :titlesonly:
 
+snapd-2-79
 snapd-2-78
 snapd-2-77
 snapd-2-76
